@@ -18,3 +18,6 @@ I made the following substitutions too the BOM:
 * Motors are smaller than I thought, I hope they have enough torque to make WideBoy balance and move.
 * Sigh, not enough engineering, to much winging and praying.
 
+## 14/07/16
+
+Added a [Block Diagram with Wiring Annotations](https://raw.githubusercontent.com/mip-rover/mip-rover.github.io/master/images/MIP-Rover-Block-Wiring.png) to the project. Let me know if anyone wants the Visio/Omni Graffle source document.
