@@ -1,0 +1,1 @@
+Fix SSH Hang: Add IPQos 0x00 sshd_config and ssh_config https://expresshosting.net/ssh-hanging-authentication/
